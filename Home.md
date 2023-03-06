@@ -1,0 +1,6 @@
+Lista de usuários conservadores e progressitas
+
+usuario_convervador = ['jairbolsonaro','CarlosBolsonaro','FlavioBolsonaro','tarcisiogdf','DamaresAlves','BolsonaroSP','carlosjordy','Rconstantino','AdrillesRJorge','amykaellasc','bernardokuster2','CarolDeToni','Damadeferroofic','danielmrosa','dramayraoficial','filgmartin','filipesabara','flferronato','IracemaHorta','JoaquinTeixeira','juliaduailibi','kimpaim','laderechadiario','leandroruschel','marceloguillay','marciovelmo','mfriasoficial','Miltonneves','oiIuiz','PATRlOTAS','pauloap','Rconstantino','SF_Moro','silvionavarro','taoquei1','viniciuscfp82','xicograziano','Zambelli2210']
+
+
+usuario_progressista= ['LulaOficial','dilmabr','Haddad_Fernando','GuilhermeBoulos','ManuelaDavila','MarceloFreixo','alamoju','anapaularenault','andrefran','BernardoMF','brunogagliasso','Brunozor','camilladelucas','camposmello','carlacartas','chicobarney','choquei','ciclopin','delucca','desmentindobozo','diegosarza','ellearaujo','fbbreal','felipeneto','flatlinres','folklipa','Itspedrito','jpdoficial1','julianadalpiva','kellymatos','LeoPericlesUP','lucasfresno','MarceloAdnet','MidiaNINJA','neongeneshit','patricia_gomes','Pedro_Barciela','randolfeap','reinaldoazevedo','ReTintaPreta','silviolual','siteptbr','TorresmoV_','wallacecorbo','xQueenOfHurts','ZAMENZA']
